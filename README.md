@@ -21,12 +21,6 @@
 ---
 
 
-## 📹 Video Demo
-
-
-#https://github.com/user-attachments/assets/5ce39dd4-7828-41d7-a790-31017a407ff2
-
-
 ---
 
 ## 🌟 Features
